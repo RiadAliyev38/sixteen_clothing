@@ -1,0 +1,67 @@
+﻿@using sixteen_clothing.Models
+@{
+    int count = 0;
+}
+<div class="row">
+    <div class="col-lg-12 grid-margin stretch-card">
+        <div class="card">
+            <div class="card-body">
+
+                <a asp-action="create" class="btn btn-success">Add Slide</a>
+                <div class="table-responsive">
+                    <table class="table table-striped">
+                        <thead>
+                            <tr>
+                                <th>
+                                    No
+                                </th>
+                                <th>
+                                    Image
+                                </th>
+                                <th>
+                                    Title
+                                </th>
+
+                                <th>
+                                    Settings
+                                </th>
+
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (Slide slide in Model)
+                            {
+                                count++;
+                                <tr>
+                                    <td class="py-1">
+                                        @count
+                                    </td>
+                                    <td>
+                                        <img src="~/assets/images/website-images/@slide.Image" alt="" />
+                                    </td>
+                                    <td>
+                                        @slide.Title
+                                    </td>
+
+                                    <td>
+                                        <a asp-action="update" asp-route-id="@slide.Id" class="btn btn-warning">
+                                            <i class="mdi mdi-lead-pencil"></i>
+                                        </a>
+                                        <a class="btn btn-danger" asp-action="delete" asp-route-id="@slide.Id">
+                                            <i class="mdi mdi-delete"></i>
+                                        </a>
+                                        <a class="btn btn-primary" asp-action="detail" asp-route-id="@slide.Id">
+                                            <i class="mdi mdi-dots-vertical"></i>
+                                        </a>
+                                    </td>
+
+                                </tr>
+                            }
+
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

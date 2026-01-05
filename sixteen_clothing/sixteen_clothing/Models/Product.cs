@@ -1,0 +1,14 @@
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace sixteen_clothing.Models;
+
+public class Product
+{
+    public int Id { get; set; }
+    public string? ImagePath { get; set; }
+    [Required]
+    [MaxLength(30, ErrorMessage = "Ad 30 dan cox olmaz")]
+    public string Title { get; set; }
+    public int Price { get; set; }
+    public string? Description { get; set; }
+}

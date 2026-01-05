@@ -1,0 +1,617 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\sixteen_clothing.bundle.scp.css",
+      "PackagePath": "staticwebassets\\sixteen_clothing.2glaeyfohx.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\css\\maps\\style.css.map",
+      "PackagePath": "staticwebassets\\admin\\css\\maps\\style.css.map"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\css\\style.css",
+      "PackagePath": "staticwebassets\\admin\\css\\style.css"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\fonts\\Roboto\\Roboto-Black.eot",
+      "PackagePath": "staticwebassets\\admin\\fonts\\Roboto\\Roboto-Black.eot"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\fonts\\Roboto\\Roboto-Black.ttf",
+      "PackagePath": "staticwebassets\\admin\\fonts\\Roboto\\Roboto-Black.ttf"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\fonts\\Roboto\\Roboto-Black.woff",
+      "PackagePath": "staticwebassets\\admin\\fonts\\Roboto\\Roboto-Black.woff"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\fonts\\Roboto\\Roboto-Black.woff2",
+      "PackagePath": "staticwebassets\\admin\\fonts\\Roboto\\Roboto-Black.woff2"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\fonts\\Roboto\\Roboto-Bold.eot",
+      "PackagePath": "staticwebassets\\admin\\fonts\\Roboto\\Roboto-Bold.eot"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\fonts\\Roboto\\Roboto-Bold.ttf",
+      "PackagePath": "staticwebassets\\admin\\fonts\\Roboto\\Roboto-Bold.ttf"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\fonts\\Roboto\\Roboto-Bold.woff",
+      "PackagePath": "staticwebassets\\admin\\fonts\\Roboto\\Roboto-Bold.woff"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\fonts\\Roboto\\Roboto-Bold.woff2",
+      "PackagePath": "staticwebassets\\admin\\fonts\\Roboto\\Roboto-Bold.woff2"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\fonts\\Roboto\\Roboto-Light.eot",
+      "PackagePath": "staticwebassets\\admin\\fonts\\Roboto\\Roboto-Light.eot"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\fonts\\Roboto\\Roboto-Light.ttf",
+      "PackagePath": "staticwebassets\\admin\\fonts\\Roboto\\Roboto-Light.ttf"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\fonts\\Roboto\\Roboto-Light.woff",
+      "PackagePath": "staticwebassets\\admin\\fonts\\Roboto\\Roboto-Light.woff"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\fonts\\Roboto\\Roboto-Light.woff2",
+      "PackagePath": "staticwebassets\\admin\\fonts\\Roboto\\Roboto-Light.woff2"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\fonts\\Roboto\\Roboto-Medium.eot",
+      "PackagePath": "staticwebassets\\admin\\fonts\\Roboto\\Roboto-Medium.eot"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\fonts\\Roboto\\Roboto-Medium.ttf",
+      "PackagePath": "staticwebassets\\admin\\fonts\\Roboto\\Roboto-Medium.ttf"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\fonts\\Roboto\\Roboto-Medium.woff",
+      "PackagePath": "staticwebassets\\admin\\fonts\\Roboto\\Roboto-Medium.woff"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\fonts\\Roboto\\Roboto-Medium.woff2",
+      "PackagePath": "staticwebassets\\admin\\fonts\\Roboto\\Roboto-Medium.woff2"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\fonts\\Roboto\\Roboto-Regular.eot",
+      "PackagePath": "staticwebassets\\admin\\fonts\\Roboto\\Roboto-Regular.eot"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\fonts\\Roboto\\Roboto-Regular.ttf",
+      "PackagePath": "staticwebassets\\admin\\fonts\\Roboto\\Roboto-Regular.ttf"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\fonts\\Roboto\\Roboto-Regular.woff",
+      "PackagePath": "staticwebassets\\admin\\fonts\\Roboto\\Roboto-Regular.woff"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\fonts\\Roboto\\Roboto-Regular.woff2",
+      "PackagePath": "staticwebassets\\admin\\fonts\\Roboto\\Roboto-Regular.woff2"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\29c8f3e4-9982-422b-9571-524d0a4d93e6Screenshot 2024-05-16 004739.png",
+      "PackagePath": "staticwebassets\\admin\\images\\29c8f3e4-9982-422b-9571-524d0a4d93e6Screenshot 2024-05-16 004739.png"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\auth\\lockscreen-bg.jpg",
+      "PackagePath": "staticwebassets\\admin\\images\\auth\\lockscreen-bg.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\auth\\login-bg.jpg",
+      "PackagePath": "staticwebassets\\admin\\images\\auth\\login-bg.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\auth\\register-bg.jpg",
+      "PackagePath": "staticwebassets\\admin\\images\\auth\\register-bg.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\faces\\face1.jpg",
+      "PackagePath": "staticwebassets\\admin\\images\\faces\\face1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\faces\\face10.jpg",
+      "PackagePath": "staticwebassets\\admin\\images\\faces\\face10.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\faces\\face11.jpg",
+      "PackagePath": "staticwebassets\\admin\\images\\faces\\face11.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\faces\\face12.jpg",
+      "PackagePath": "staticwebassets\\admin\\images\\faces\\face12.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\faces\\face13.jpg",
+      "PackagePath": "staticwebassets\\admin\\images\\faces\\face13.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\faces\\face14.jpg",
+      "PackagePath": "staticwebassets\\admin\\images\\faces\\face14.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\faces\\face15.jpg",
+      "PackagePath": "staticwebassets\\admin\\images\\faces\\face15.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\faces\\face16.jpg",
+      "PackagePath": "staticwebassets\\admin\\images\\faces\\face16.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\faces\\face17.jpg",
+      "PackagePath": "staticwebassets\\admin\\images\\faces\\face17.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\faces\\face18.jpg",
+      "PackagePath": "staticwebassets\\admin\\images\\faces\\face18.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\faces\\face19.jpg",
+      "PackagePath": "staticwebassets\\admin\\images\\faces\\face19.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\faces\\face2.jpg",
+      "PackagePath": "staticwebassets\\admin\\images\\faces\\face2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\faces\\face20.jpg",
+      "PackagePath": "staticwebassets\\admin\\images\\faces\\face20.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\faces\\face21.jpg",
+      "PackagePath": "staticwebassets\\admin\\images\\faces\\face21.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\faces\\face22.jpg",
+      "PackagePath": "staticwebassets\\admin\\images\\faces\\face22.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\faces\\face23.jpg",
+      "PackagePath": "staticwebassets\\admin\\images\\faces\\face23.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\faces\\face24.jpg",
+      "PackagePath": "staticwebassets\\admin\\images\\faces\\face24.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\faces\\face25.jpg",
+      "PackagePath": "staticwebassets\\admin\\images\\faces\\face25.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\faces\\face26.jpg",
+      "PackagePath": "staticwebassets\\admin\\images\\faces\\face26.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\faces\\face27.jpg",
+      "PackagePath": "staticwebassets\\admin\\images\\faces\\face27.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\faces\\face3.jpg",
+      "PackagePath": "staticwebassets\\admin\\images\\faces\\face3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\faces\\face4.jpg",
+      "PackagePath": "staticwebassets\\admin\\images\\faces\\face4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\faces\\face5.jpg",
+      "PackagePath": "staticwebassets\\admin\\images\\faces\\face5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\faces\\face6.jpg",
+      "PackagePath": "staticwebassets\\admin\\images\\faces\\face6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\faces\\face7.jpg",
+      "PackagePath": "staticwebassets\\admin\\images\\faces\\face7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\faces\\face8.jpg",
+      "PackagePath": "staticwebassets\\admin\\images\\faces\\face8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\faces\\face9.jpg",
+      "PackagePath": "staticwebassets\\admin\\images\\faces\\face9.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\favicon.ico",
+      "PackagePath": "staticwebassets\\admin\\images\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\favicon.png",
+      "PackagePath": "staticwebassets\\admin\\images\\favicon.png"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\logo-mini.svg",
+      "PackagePath": "staticwebassets\\admin\\images\\logo-mini.svg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\logo.svg",
+      "PackagePath": "staticwebassets\\admin\\images\\logo.svg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\js\\Chart.min.js",
+      "PackagePath": "staticwebassets\\admin\\js\\Chart.min.js"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\js\\chart.js",
+      "PackagePath": "staticwebassets\\admin\\js\\chart.js"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\js\\dashboard.js",
+      "PackagePath": "staticwebassets\\admin\\js\\dashboard.js"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\js\\data-table.js",
+      "PackagePath": "staticwebassets\\admin\\js\\data-table.js"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\js\\dataTables.bootstrap4.js",
+      "PackagePath": "staticwebassets\\admin\\js\\dataTables.bootstrap4.js"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\js\\documentation.js",
+      "PackagePath": "staticwebassets\\admin\\js\\documentation.js"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\js\\file-upload.js",
+      "PackagePath": "staticwebassets\\admin\\js\\file-upload.js"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\js\\hoverable-collapse.js",
+      "PackagePath": "staticwebassets\\admin\\js\\hoverable-collapse.js"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\js\\jquery.cookie.js",
+      "PackagePath": "staticwebassets\\admin\\js\\jquery.cookie.js"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\js\\jquery.dataTables.js",
+      "PackagePath": "staticwebassets\\admin\\js\\jquery.dataTables.js"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\js\\off-canvas.js",
+      "PackagePath": "staticwebassets\\admin\\js\\off-canvas.js"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\js\\tabs.js",
+      "PackagePath": "staticwebassets\\admin\\js\\tabs.js"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\js\\template.js",
+      "PackagePath": "staticwebassets\\admin\\js\\template.js"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\vendors\\base\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\admin\\vendors\\base\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\vendors\\base\\vendor.bundle.base.css",
+      "PackagePath": "staticwebassets\\admin\\vendors\\base\\vendor.bundle.base.css"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\vendors\\base\\vendor.bundle.base.js",
+      "PackagePath": "staticwebassets\\admin\\vendors\\base\\vendor.bundle.base.js"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\vendors\\chart.js\\Chart.min.js",
+      "PackagePath": "staticwebassets\\admin\\vendors\\chart.js\\Chart.min.js"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\vendors\\datatables.net-bs4\\dataTables.bootstrap4.css",
+      "PackagePath": "staticwebassets\\admin\\vendors\\datatables.net-bs4\\dataTables.bootstrap4.css"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\vendors\\datatables.net-bs4\\dataTables.bootstrap4.js",
+      "PackagePath": "staticwebassets\\admin\\vendors\\datatables.net-bs4\\dataTables.bootstrap4.js"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\vendors\\datatables.net\\jquery.dataTables.js",
+      "PackagePath": "staticwebassets\\admin\\vendors\\datatables.net\\jquery.dataTables.js"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\vendors\\mdi\\css\\materialdesignicons.min.css",
+      "PackagePath": "staticwebassets\\admin\\vendors\\mdi\\css\\materialdesignicons.min.css"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\vendors\\mdi\\css\\materialdesignicons.min.css.map",
+      "PackagePath": "staticwebassets\\admin\\vendors\\mdi\\css\\materialdesignicons.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\vendors\\mdi\\fonts\\materialdesignicons-webfont.eot",
+      "PackagePath": "staticwebassets\\admin\\vendors\\mdi\\fonts\\materialdesignicons-webfont.eot"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\vendors\\mdi\\fonts\\materialdesignicons-webfont.ttf",
+      "PackagePath": "staticwebassets\\admin\\vendors\\mdi\\fonts\\materialdesignicons-webfont.ttf"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\vendors\\mdi\\fonts\\materialdesignicons-webfont.woff",
+      "PackagePath": "staticwebassets\\admin\\vendors\\mdi\\fonts\\materialdesignicons-webfont.woff"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\vendors\\mdi\\fonts\\materialdesignicons-webfont.woff2",
+      "PackagePath": "staticwebassets\\admin\\vendors\\mdi\\fonts\\materialdesignicons-webfont.woff2"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\css\\flex-slider.css",
+      "PackagePath": "staticwebassets\\assets\\css\\flex-slider.css"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\css\\fontawesome.css",
+      "PackagePath": "staticwebassets\\assets\\css\\fontawesome.css"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\css\\owl.css",
+      "PackagePath": "staticwebassets\\assets\\css\\owl.css"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\css\\templatemo-sixteen.css",
+      "PackagePath": "staticwebassets\\assets\\css\\templatemo-sixteen.css"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\fonts\\Flaticon.woff",
+      "PackagePath": "staticwebassets\\assets\\fonts\\Flaticon.woff"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\fonts\\FontAwesome.otf",
+      "PackagePath": "staticwebassets\\assets\\fonts\\FontAwesome.otf"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\fonts\\flexslider-icon.eot",
+      "PackagePath": "staticwebassets\\assets\\fonts\\flexslider-icon.eot"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\fonts\\flexslider-icon.svg",
+      "PackagePath": "staticwebassets\\assets\\fonts\\flexslider-icon.svg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\fonts\\flexslider-icon.ttf",
+      "PackagePath": "staticwebassets\\assets\\fonts\\flexslider-icon.ttf"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\fonts\\flexslider-icon.woff",
+      "PackagePath": "staticwebassets\\assets\\fonts\\flexslider-icon.woff"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\fonts\\fontawesome-webfont.eot",
+      "PackagePath": "staticwebassets\\assets\\fonts\\fontawesome-webfont.eot"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\fonts\\fontawesome-webfont.svg",
+      "PackagePath": "staticwebassets\\assets\\fonts\\fontawesome-webfont.svg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\fonts\\fontawesome-webfont.ttf",
+      "PackagePath": "staticwebassets\\assets\\fonts\\fontawesome-webfont.ttf"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\fonts\\fontawesome-webfont.woff",
+      "PackagePath": "staticwebassets\\assets\\fonts\\fontawesome-webfont.woff"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\fonts\\fontawesome-webfont.woff2",
+      "PackagePath": "staticwebassets\\assets\\fonts\\fontawesome-webfont.woff2"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\fonts\\slick.eot",
+      "PackagePath": "staticwebassets\\assets\\fonts\\slick.eot"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\fonts\\slick.svg",
+      "PackagePath": "staticwebassets\\assets\\fonts\\slick.svg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\fonts\\slick.ttf",
+      "PackagePath": "staticwebassets\\assets\\fonts\\slick.ttf"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\fonts\\slick.woff",
+      "PackagePath": "staticwebassets\\assets\\fonts\\slick.woff"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\images\\about-heading.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\about-heading.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\images\\client-01.png",
+      "PackagePath": "staticwebassets\\assets\\images\\client-01.png"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\images\\contact-heading.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\contact-heading.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\images\\feature-image.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\feature-image.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\images\\more-info.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\more-info.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\images\\product_01.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\product_01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\images\\product_02.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\product_02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\images\\product_03.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\product_03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\images\\product_04.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\product_04.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\images\\product_05.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\product_05.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\images\\product_06.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\product_06.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\images\\products-heading.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\products-heading.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\images\\services-bg.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\services-bg.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\images\\slide_01.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\slide_01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\images\\slide_02.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\slide_02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\images\\slide_03.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\slide_03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\images\\team_01.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\team_01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\images\\team_02.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\team_02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\images\\team_03.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\team_03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\images\\team_04.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\team_04.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\images\\team_05.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\team_05.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\images\\team_06.jpg",
+      "PackagePath": "staticwebassets\\assets\\images\\team_06.jpg"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\js\\accordions.js",
+      "PackagePath": "staticwebassets\\assets\\js\\accordions.js"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\js\\custom.js",
+      "PackagePath": "staticwebassets\\assets\\js\\custom.js"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\js\\isotope.js",
+      "PackagePath": "staticwebassets\\assets\\js\\isotope.js"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\js\\owl.js",
+      "PackagePath": "staticwebassets\\assets\\js\\owl.js"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\assets\\js\\slick.js",
+      "PackagePath": "staticwebassets\\assets\\js\\slick.js"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\vendor\\bootstrap\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\vendor\\bootstrap\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\vendor\\bootstrap\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\vendor\\bootstrap\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\vendor\\bootstrap\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\vendor\\bootstrap\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\vendor\\bootstrap\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\vendor\\bootstrap\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\vendor\\bootstrap\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\vendor\\bootstrap\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\vendor\\jquery\\jquery.js",
+      "PackagePath": "staticwebassets\\vendor\\jquery\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\vendor\\jquery\\jquery.min.js",
+      "PackagePath": "staticwebassets\\vendor\\jquery\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\vendor\\jquery\\jquery.min.map",
+      "PackagePath": "staticwebassets\\vendor\\jquery\\jquery.min.map"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\vendor\\jquery\\jquery.slim.js",
+      "PackagePath": "staticwebassets\\vendor\\jquery\\jquery.slim.js"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\vendor\\jquery\\jquery.slim.min.js",
+      "PackagePath": "staticwebassets\\vendor\\jquery\\jquery.slim.min.js"
+    },
+    {
+      "Id": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\vendor\\jquery\\jquery.slim.min.map",
+      "PackagePath": "staticwebassets\\vendor\\jquery\\jquery.slim.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.sixteen_clothing.props",
+      "PackagePath": "build\\sixteen_clothing.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.sixteen_clothing.props",
+      "PackagePath": "buildMultiTargeting\\sixteen_clothing.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.sixteen_clothing.props",
+      "PackagePath": "buildTransitive\\sixteen_clothing.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.sixteen_clothing.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.sixteen_clothing.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
