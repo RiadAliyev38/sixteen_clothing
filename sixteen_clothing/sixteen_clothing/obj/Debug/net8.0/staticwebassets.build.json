@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "NPZVjtvKD1Mwx13hVsLkAdKKl51OhOpEWSs6f7MD0aA=",
+  "Hash": "sunQ7tY3hvTI2g96F39uiCRfZqwKlW1nRK1ItW6gEHo=",
   "Source": "sixteen_clothing",
   "BasePath": "_content/sixteen_clothing",
   "Mode": "Default",
@@ -521,6 +521,27 @@
       "OriginalItemSpec": "wwwroot\\admin\\fonts\\Roboto\\Roboto-Regular.woff2"
     },
     {
+      "Identity": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\21cfbd4f-66c2-42e5-a043-6ba29e57fa14Screenshot 2024-05-09 130736.png",
+      "SourceId": "sixteen_clothing",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\",
+      "BasePath": "_content/sixteen_clothing",
+      "RelativePath": "admin/images/21cfbd4f-66c2-42e5-a043-6ba29e57fa14Screenshot 2024-05-09 130736#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "p0ktt8npxg",
+      "Integrity": "Z+guok3YLBGcXScuTXF+W8oEIxFstx/hfBuXkEHv60k=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\admin\\images\\21cfbd4f-66c2-42e5-a043-6ba29e57fa14Screenshot 2024-05-09 130736.png"
+    },
+    {
       "Identity": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\29c8f3e4-9982-422b-9571-524d0a4d93e6Screenshot 2024-05-16 004739.png",
       "SourceId": "sixteen_clothing",
       "SourceType": "Discovered",
@@ -540,6 +561,27 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\admin\\images\\29c8f3e4-9982-422b-9571-524d0a4d93e6Screenshot 2024-05-16 004739.png"
+    },
+    {
+      "Identity": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\8b288ca9-8084-44e8-80ad-017fc685d404Screenshot 2024-05-09 130736.png",
+      "SourceId": "sixteen_clothing",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\",
+      "BasePath": "_content/sixteen_clothing",
+      "RelativePath": "admin/images/8b288ca9-8084-44e8-80ad-017fc685d404Screenshot 2024-05-09 130736#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "p0ktt8npxg",
+      "Integrity": "Z+guok3YLBGcXScuTXF+W8oEIxFstx/hfBuXkEHv60k=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\admin\\images\\8b288ca9-8084-44e8-80ad-017fc685d404Screenshot 2024-05-09 130736.png"
     },
     {
       "Identity": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\auth\\lockscreen-bg.jpg",
@@ -603,6 +645,27 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\admin\\images\\auth\\register-bg.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\bfd3b865-3861-4a52-b556-d66d5eb54810Screenshot 2024-05-12 183841.png",
+      "SourceId": "sixteen_clothing",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\",
+      "BasePath": "_content/sixteen_clothing",
+      "RelativePath": "admin/images/bfd3b865-3861-4a52-b556-d66d5eb54810Screenshot 2024-05-12 183841#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "66bf8grtkv",
+      "Integrity": "suG5/NzCHXHwJfMfUrctAhb6adN1bLNwaU5qrwiI60A=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\admin\\images\\bfd3b865-3861-4a52-b556-d66d5eb54810Screenshot 2024-05-12 183841.png"
     },
     {
       "Identity": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\faces\\face1.jpg",
@@ -4952,6 +5015,88 @@
       ]
     },
     {
+      "Route": "admin/images/21cfbd4f-66c2-42e5-a043-6ba29e57fa14Screenshot 2024-05-09 130736.p0ktt8npxg.png",
+      "AssetFile": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\21cfbd4f-66c2-42e5-a043-6ba29e57fa14Screenshot 2024-05-09 130736.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "10945"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z+guok3YLBGcXScuTXF+W8oEIxFstx/hfBuXkEHv60k=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 05 Jan 2026 19:00:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "p0ktt8npxg"
+        },
+        {
+          "Name": "label",
+          "Value": "admin/images/21cfbd4f-66c2-42e5-a043-6ba29e57fa14Screenshot 2024-05-09 130736.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Z+guok3YLBGcXScuTXF+W8oEIxFstx/hfBuXkEHv60k="
+        }
+      ]
+    },
+    {
+      "Route": "admin/images/21cfbd4f-66c2-42e5-a043-6ba29e57fa14Screenshot 2024-05-09 130736.png",
+      "AssetFile": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\21cfbd4f-66c2-42e5-a043-6ba29e57fa14Screenshot 2024-05-09 130736.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "10945"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z+guok3YLBGcXScuTXF+W8oEIxFstx/hfBuXkEHv60k=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 05 Jan 2026 19:00:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Z+guok3YLBGcXScuTXF+W8oEIxFstx/hfBuXkEHv60k="
+        }
+      ]
+    },
+    {
       "Route": "admin/images/29c8f3e4-9982-422b-9571-524d0a4d93e6Screenshot 2024-05-16 004739.mfdfonydm4.png",
       "AssetFile": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\29c8f3e4-9982-422b-9571-524d0a4d93e6Screenshot 2024-05-16 004739.png",
       "Selectors": [],
@@ -5030,6 +5175,88 @@
         {
           "Name": "integrity",
           "Value": "sha256-PtqZH1uEn76POCg9khAWCDjnusT+zj0MMoxSRE3b0sw="
+        }
+      ]
+    },
+    {
+      "Route": "admin/images/8b288ca9-8084-44e8-80ad-017fc685d404Screenshot 2024-05-09 130736.p0ktt8npxg.png",
+      "AssetFile": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\8b288ca9-8084-44e8-80ad-017fc685d404Screenshot 2024-05-09 130736.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "10945"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z+guok3YLBGcXScuTXF+W8oEIxFstx/hfBuXkEHv60k=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 05 Jan 2026 19:09:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "p0ktt8npxg"
+        },
+        {
+          "Name": "label",
+          "Value": "admin/images/8b288ca9-8084-44e8-80ad-017fc685d404Screenshot 2024-05-09 130736.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Z+guok3YLBGcXScuTXF+W8oEIxFstx/hfBuXkEHv60k="
+        }
+      ]
+    },
+    {
+      "Route": "admin/images/8b288ca9-8084-44e8-80ad-017fc685d404Screenshot 2024-05-09 130736.png",
+      "AssetFile": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\8b288ca9-8084-44e8-80ad-017fc685d404Screenshot 2024-05-09 130736.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "10945"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z+guok3YLBGcXScuTXF+W8oEIxFstx/hfBuXkEHv60k=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 05 Jan 2026 19:09:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Z+guok3YLBGcXScuTXF+W8oEIxFstx/hfBuXkEHv60k="
         }
       ]
     },
@@ -5276,6 +5503,88 @@
         {
           "Name": "integrity",
           "Value": "sha256-FERSuRNTh4f1wpot0JXQOAxba6vEiFcaf7IS5cI+F18="
+        }
+      ]
+    },
+    {
+      "Route": "admin/images/bfd3b865-3861-4a52-b556-d66d5eb54810Screenshot 2024-05-12 183841.66bf8grtkv.png",
+      "AssetFile": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\bfd3b865-3861-4a52-b556-d66d5eb54810Screenshot 2024-05-12 183841.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5411"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"suG5/NzCHXHwJfMfUrctAhb6adN1bLNwaU5qrwiI60A=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 05 Jan 2026 19:10:11 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "66bf8grtkv"
+        },
+        {
+          "Name": "label",
+          "Value": "admin/images/bfd3b865-3861-4a52-b556-d66d5eb54810Screenshot 2024-05-12 183841.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-suG5/NzCHXHwJfMfUrctAhb6adN1bLNwaU5qrwiI60A="
+        }
+      ]
+    },
+    {
+      "Route": "admin/images/bfd3b865-3861-4a52-b556-d66d5eb54810Screenshot 2024-05-12 183841.png",
+      "AssetFile": "C:\\Users\\riada\\OneDrive\\Masaüstü\\sixteen_clothing\\sixteen_clothing\\sixteen_clothing\\wwwroot\\admin\\images\\bfd3b865-3861-4a52-b556-d66d5eb54810Screenshot 2024-05-12 183841.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5411"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"suG5/NzCHXHwJfMfUrctAhb6adN1bLNwaU5qrwiI60A=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 05 Jan 2026 19:10:11 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-suG5/NzCHXHwJfMfUrctAhb6adN1bLNwaU5qrwiI60A="
         }
       ]
     },
@@ -13748,7 +14057,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 05 Jan 2026 13:37:19 GMT"
+          "Value": "Mon, 05 Jan 2026 19:06:08 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -13793,7 +14102,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 05 Jan 2026 13:37:19 GMT"
+          "Value": "Mon, 05 Jan 2026 19:06:08 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -13838,7 +14147,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 05 Jan 2026 13:37:19 GMT"
+          "Value": "Mon, 05 Jan 2026 19:06:08 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -13875,7 +14184,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 05 Jan 2026 13:37:19 GMT"
+          "Value": "Mon, 05 Jan 2026 19:06:08 GMT"
         },
         {
           "Name": "Cache-Control",

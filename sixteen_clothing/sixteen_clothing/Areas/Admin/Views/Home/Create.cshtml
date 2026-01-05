@@ -1,22 +1,38 @@
 ﻿@using sixteen_clothing.Models
 @model Product
 
-<form method="post"
-      asp-area="Admin"
-      asp-controller="Home"
-      asp-action="Create">
+<h4 class="mb-3">Create Product</h4>
 
-    <div class="form-group">
-        <label>Name</label>
-        <input asp-for="Title" class="form-control" />
-        <span asp-validation-for="Title" class="text-danger"></span>
+<form method="post" enctype="multipart/form-data">
+    <table class="table table-bordered">
+        <tr>
+            <th style="width:200px">Title</th>
+            <td>
+                <input asp-for="Title" class="form-control">
+                <span asp-validation-for="Title" class="text-danger"></span>
+            </td>
+        </tr>
+        <tr>
+            <th>Price</th>
+            <td>
+                <input asp-for="Price" class="form-control">
+            </td>
+        </tr>
+        <tr>
+            <th>Description</th>
+            <td>
+                <textarea asp-for="Description" class="form-control"></textarea>
+            </td>
+        </tr>
+        <tr>
+            <th>Image</th>
+            <td>
+                <input asp-for="Photo" type="file" class="form-control">
+                <span asp-validation-for="Photo" class="text-danger"></span>
+            </td>
+        </tr>
+    </table>
 
-    </div>
-
-    <div class="form-group">
-        <label>Price</label>
-        <input asp-for="Price" class="form-control">
-    </div>
-
-    <button type="submit" class="btn btn-primary">Submit</button>
+    <button class="btn btn-success">Create</button>
+    <a asp-action="Table" class="btn btn-light">Cancel</a>
 </form>

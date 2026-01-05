@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("sixteen_clothing")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1e5b7a8bb0a92b3c25d468f3aa1ef73de5d90c15")]
 [assembly: System.Reflection.AssemblyProductAttribute("sixteen_clothing")]
 [assembly: System.Reflection.AssemblyTitleAttribute("sixteen_clothing")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

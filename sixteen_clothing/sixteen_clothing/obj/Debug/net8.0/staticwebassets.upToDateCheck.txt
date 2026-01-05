@@ -20,10 +20,13 @@ wwwroot\admin\fonts\Roboto\Roboto-Regular.eot
 wwwroot\admin\fonts\Roboto\Roboto-Regular.ttf
 wwwroot\admin\fonts\Roboto\Roboto-Regular.woff
 wwwroot\admin\fonts\Roboto\Roboto-Regular.woff2
+wwwroot\admin\images\21cfbd4f-66c2-42e5-a043-6ba29e57fa14Screenshot 2024-05-09 130736.png
 wwwroot\admin\images\29c8f3e4-9982-422b-9571-524d0a4d93e6Screenshot 2024-05-16 004739.png
+wwwroot\admin\images\8b288ca9-8084-44e8-80ad-017fc685d404Screenshot 2024-05-09 130736.png
 wwwroot\admin\images\auth\lockscreen-bg.jpg
 wwwroot\admin\images\auth\login-bg.jpg
 wwwroot\admin\images\auth\register-bg.jpg
+wwwroot\admin\images\bfd3b865-3861-4a52-b556-d66d5eb54810Screenshot 2024-05-12 183841.png
 wwwroot\admin\images\faces\face1.jpg
 wwwroot\admin\images\faces\face10.jpg
 wwwroot\admin\images\faces\face11.jpg

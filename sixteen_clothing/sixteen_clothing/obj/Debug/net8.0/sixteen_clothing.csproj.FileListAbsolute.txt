@@ -146,3 +146,4 @@ C:\Users\riada\OneDrive\Masaüstü\sixteen_clothing\sixteen_clothing\sixteen_clo
 C:\Users\riada\OneDrive\Masaüstü\sixteen_clothing\sixteen_clothing\sixteen_clothing\obj\Debug\net8.0\sixteen_clothing.pdb
 C:\Users\riada\OneDrive\Masaüstü\sixteen_clothing\sixteen_clothing\sixteen_clothing\obj\Debug\net8.0\sixteen_clothing.genruntimeconfig.cache
 C:\Users\riada\OneDrive\Masaüstü\sixteen_clothing\sixteen_clothing\sixteen_clothing\obj\Debug\net8.0\ref\sixteen_clothing.dll
+C:\Users\riada\OneDrive\Masaüstü\sixteen_clothing\sixteen_clothing\sixteen_clothing\obj\Debug\net8.0\sixteen_clothing.sourcelink.json

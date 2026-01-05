@@ -396,6 +396,24 @@
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\admin\fonts\Roboto\Roboto-Regular.woff2'))</OriginalItemSpec>
     </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\admin\images\21cfbd4f-66c2-42e5-a043-6ba29e57fa14Screenshot 2024-05-09 130736.png'))">
+      <SourceType>Package</SourceType>
+      <SourceId>sixteen_clothing</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/sixteen_clothing</BasePath>
+      <RelativePath>admin/images/21cfbd4f-66c2-42e5-a043-6ba29e57fa14Screenshot 2024-05-09 130736.png</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>p0ktt8npxg</Fingerprint>
+      <Integrity>Z+guok3YLBGcXScuTXF+W8oEIxFstx/hfBuXkEHv60k=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\admin\images\21cfbd4f-66c2-42e5-a043-6ba29e57fa14Screenshot 2024-05-09 130736.png'))</OriginalItemSpec>
+    </StaticWebAsset>
     <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\admin\images\29c8f3e4-9982-422b-9571-524d0a4d93e6Screenshot 2024-05-16 004739.png'))">
       <SourceType>Package</SourceType>
       <SourceId>sixteen_clothing</SourceId>
@@ -413,6 +431,24 @@
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\admin\images\29c8f3e4-9982-422b-9571-524d0a4d93e6Screenshot 2024-05-16 004739.png'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\admin\images\8b288ca9-8084-44e8-80ad-017fc685d404Screenshot 2024-05-09 130736.png'))">
+      <SourceType>Package</SourceType>
+      <SourceId>sixteen_clothing</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/sixteen_clothing</BasePath>
+      <RelativePath>admin/images/8b288ca9-8084-44e8-80ad-017fc685d404Screenshot 2024-05-09 130736.png</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>p0ktt8npxg</Fingerprint>
+      <Integrity>Z+guok3YLBGcXScuTXF+W8oEIxFstx/hfBuXkEHv60k=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\admin\images\8b288ca9-8084-44e8-80ad-017fc685d404Screenshot 2024-05-09 130736.png'))</OriginalItemSpec>
     </StaticWebAsset>
     <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\admin\images\auth\lockscreen-bg.jpg'))">
       <SourceType>Package</SourceType>
@@ -467,6 +503,24 @@
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\admin\images\auth\register-bg.jpg'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\admin\images\bfd3b865-3861-4a52-b556-d66d5eb54810Screenshot 2024-05-12 183841.png'))">
+      <SourceType>Package</SourceType>
+      <SourceId>sixteen_clothing</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/sixteen_clothing</BasePath>
+      <RelativePath>admin/images/bfd3b865-3861-4a52-b556-d66d5eb54810Screenshot 2024-05-12 183841.png</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>66bf8grtkv</Fingerprint>
+      <Integrity>suG5/NzCHXHwJfMfUrctAhb6adN1bLNwaU5qrwiI60A=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\admin\images\bfd3b865-3861-4a52-b556-d66d5eb54810Screenshot 2024-05-12 183841.png'))</OriginalItemSpec>
     </StaticWebAsset>
     <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\admin\images\faces\face1.jpg'))">
       <SourceType>Package</SourceType>
